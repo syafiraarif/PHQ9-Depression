@@ -8,4 +8,4 @@ This repository contains the data preprocessing, hyperparameter tuning, model ev
 - `synthetic_PHQ9_dataset.csv`: Synthetic dataset matching the schema of the study dataset so reviewers and researchers can test the notebook end-to-end.
 
 ## Data Privacy Notice
-The original respondent dataset is **not** included in this public repository to protect participant confidentiality and comply with research ethics requirements. Researchers seeking access to de-identified data for academic verification may contact the corresponding author upon reasonable request.
+The original respondent dataset is **not** included in this public repository to protect participant confidentiality and comply with research ethics requirements.
